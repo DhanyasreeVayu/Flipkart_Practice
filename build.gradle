@@ -23,6 +23,7 @@ dependencies {
 
     // https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java
     implementation 'org.seleniumhq.selenium:selenium-java:4.21.0'
+    implementation 'io.github.bonigarcia:webdrivermanager:5.8.0'
 
 }
 
@@ -57,7 +58,7 @@ test {
 
 }
 
-mainClassName = 'demo.App'
+// mainClassName = 'demo.App'
 
 checkstyle {
     toolVersion = '8.45' // Check for the latest version compatible with your setup

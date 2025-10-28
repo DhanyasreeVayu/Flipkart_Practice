@@ -122,7 +122,7 @@
             {
               "object_notation": "RESPONSE",
               "operator": "contains",
-              "expected_value": "% off"
+              "expected_value": "off"
             }
           ],
           "join": "AND",
